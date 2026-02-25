@@ -1,13 +1,54 @@
+<!---<?php if (isset($_GET['status'])): ?>
+    <div class="form-message">
+        <?php if ($_GET['status'] === 'success'): ?>
+            <p class="success">Message sent successfully!</p>
+        <?php elseif ($_GET['status'] === 'error'): ?>
+            <p class="error">Something went wrong. Please try again.</p>
+        <?php elseif ($_GET['status'] === 'invalid-email'): ?>
+            <p class="error">Please enter a valid email address.</p>
+        <?php endif; ?>
+    </div>
+<?php endif; ?>--->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tshilinzi Anzani NPC</title>
+
+<title>Mental Health & Community Support in Johannesburg | Tshilinzi Anzani NPC</title>
+
+<meta name="description" content="Tshilinzi Anzani NPC provides accessible mental health and community support services in Johannesburg. Ethical, inclusive, and people-centered care.">
+
+<meta name="keywords" content="mental health support Johannesburg, community wellness South Africa, nonprofit mental health, Tshilinzi Anzani NPC">
+
+<meta name="author" content="Tshilinzi Anzani NPC">
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://yourdomain.co.za/">
+
+<!-- Open Graph (Social Sharing) -->
+<meta property="og:title" content="Tshilinzi Anzani NPC | Community & Mental Health Support">
+<meta property="og:description" content="Accessible, ethical mental health and community support services in Johannesburg.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yourdomain.co.za/">
+<meta property="og:image" content="https://yourdomain.co.za/images/social-preview.jpg">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tshilinzi Anzani NPC">
+<meta name="twitter:description" content="Community and mental health support in Johannesburg.">
+<meta name="twitter:image" content="https://yourdomain.co.za/images/social-preview.jpg">
+
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
 </head>
 <body>
-
+<div id="loader">
+  <div class="spinner"></div>
+</div>
 <header>
   <h1>TSHILINZI ANZANI NPC</h1>
 
@@ -100,17 +141,17 @@
   <h2 class="section-title">Healing, Learning, Thriving</h2>
   <div class="cards">
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1579940906975-56d1b587f3c8?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8c291dGglMjBhZnJpY2ElMjBtb25leXxlbnwwfHwwfHx8MA%3D%3D" alt="Money Narrative">
+      <img src="https://images.unsplash.com/photo-1579940906975-56d1b587f3c8?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8c291dGglMjBhZnJpY2ElMjBtb25leXxlbnwwfHwwfHx8MA%3D%3D" alt="Tshilinzi Anzani NPC Money Narrative Methodology" loading="lazy">
       <h4>Money Narrative Methodology</h4>
       <p>Facilitated reflection processes promoting healthier money behaviours and emotional literacy.</p>
     </div>
-    <div class="card" style="border-left: 1px solid #aaa;">
-      <img src="https://images.unsplash.com/photo-1740065592719-052d3e5ec6fb?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NzZ8fGdyb3VwJTIwb2YlMjBibGFjayUyMHBlb3BsZXxlbnwwfHwwfHx8MA%3D%3D" alt="Group Coaching">
+    <div class="card card-border">
+      <img src="https://images.unsplash.com/photo-1740065592719-052d3e5ec6fb?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NzZ8fGdyb3VwJTIwb2YlMjBibGFjayUyMHBlb3BsZXxlbnwwfHwwfHx8MA%3D%3D" alt="Tshilinzi Anzani NPC Group Coaching" loading="lazy">
       <h4>Group Coaching & Facilitation</h4>
       <p>Structured psycho-educational group sessions supporting confidence and relational wellbeing.</p>
     </div>
-    <div class="card" style="border-left: 1px solid #aaa;">
-      <img src="https://images.unsplash.com/photo-1573495804664-b1c0849525af?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y291bnNlbGluZ3xlbnwwfHwwfHx8MA%3D%3D" alt="Mental Health Workshop">
+    <div class="card card-border">
+      <img src="https://images.unsplash.com/photo-1573495804664-b1c0849525af?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y291bnNlbGluZ3xlbnwwfHwwfHx8MA%3D%3D" alt="Tshilinzi Anzani NPC Mental Health Workshop" loading="lazy">
       <h4>Mental Health Workshops</h4>
       <p>Accessible workshops increasing awareness, personal development and community support systems.</p>
     </div>
@@ -150,7 +191,7 @@
     </div>
 
     <div class="future-image">
-      <img src="https://media.istockphoto.com/id/162957116/photo/portrait-of-happy-young-south-african-girl-in-classroom.webp?a=1&b=1&s=612x612&w=0&k=20&c=SNWszRnO-Oo3waES3AF1bdFrWb4ZMzilON1uRKuS_LA=" alt="Community learning workshop">
+      <img src="https://media.istockphoto.com/id/162957116/photo/portrait-of-happy-young-south-african-girl-in-classroom.webp?a=1&b=1&s=612x612&w=0&k=20&c=SNWszRnO-Oo3waES3AF1bdFrWb4ZMzilON1uRKuS_LA=" alt="Tshilinzi Anzani NPC Community learning workshop" loading="lazy">
     </div>
   </div>
 </section>
@@ -166,15 +207,66 @@
     <a href="#" class="btn btn-outline">Connect With Us</a>
   </div>
 </section>
+<section class="contact-section">
+  <div class="contact-wrapper">
 
+    <h2 class="contact-title">Contact Us</h2>
+
+    <div class="contact-container">
+
+      <!-- LEFT SIDE -->
+      <div class="contact-info">
+        <div class="info-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <p>478 Chuene Street, Benoni, SA</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <p>info@tshilinzanzani.org</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <p>+27 73 317 6729</p>
+          </div>
+        </div>
+
+        <!-- Smaller Map -->
+<div class="map-container">
+  <iframe 
+    src="https://www.google.com/maps?q=478+Chuene+Street,+Wattville,+Benoni,+Gauteng,+South+Africa&output=embed"
+    loading="lazy">
+  </iframe>
+</div>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="contact-form">
+        <form action="contact.php" method="POST">
+          <input type="text" name="name" placeholder="Full Name" required>
+          <input type="email" name="email" placeholder="Email Address" required>
+          <input type="text" name="subject" placeholder="Subject" required>
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
 <!-- Footer -->
 <footer class="footer">
   <div class="footer-grid">
     <div>
-      <h4>Contact</h4>
-      <p>478 Chuene Street</p>
-      <p>Wattville, Benoni, Gauteng</p>
-      <p>+27 73 317 6729</p>
+      <p>Tshilinzi Anzani NPC empowers individuals and communities through mental health, coaching, and financial literacy programmes</p>
     </div>
     <div>
       <h4>Quick Links</h4>
@@ -202,7 +294,7 @@
     © 2026 Tshilinzi Anzani NPC | All Rights Reserved
   </div>
 </div>
-
+<button id="backToTop">↑</button>
 <script>
 const slides = document.querySelectorAll(".statement");
 const nextBtn = document.querySelector(".statement-slider .next");
@@ -236,6 +328,29 @@ const navMenu = document.getElementById("nav-menu");
 
 hamburger.addEventListener("click", () => {
   navMenu.classList.toggle("active");
+});
+</script>
+<script>
+window.addEventListener("load", function() {
+  document.getElementById("loader").style.display = "none";
+});
+</script>
+<script>
+const backToTopBtn = document.getElementById("backToTop");
+
+window.addEventListener("scroll", function() {
+  if (window.scrollY > 300) {
+    backToTopBtn.style.display = "block";
+  } else {
+    backToTopBtn.style.display = "none";
+  }
+});
+
+backToTopBtn.addEventListener("click", function() {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
 });
 </script>
 </body>
